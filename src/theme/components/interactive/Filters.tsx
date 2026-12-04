@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Checkbox, Link, PriceRange, Select, useStorefront, type Facet, type Listing, type SortKey } from '@dripfunnel/storefront-core/theme'
+import { Checkbox, Link, PriceRange, Select, useLoadOnScroll, useStorefront, type Facet, type Listing, type SortKey } from '@dripfunnel/storefront-core/theme'
 import { ChevronDown, ChevronLeft, ChevronRight, Close, Sliders } from '../Icons'
 import styles from '../../styles/listing.module.css'
 
