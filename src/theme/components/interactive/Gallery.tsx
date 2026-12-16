@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Image, useStorefront, type Photo } from '@dripfunnel/storefront-core/theme'
+import { Image, useStorefront, type Photo } from '@shopevy/storefront-core/theme'
 import { Close, Maximize } from '../Icons'
 
 /** The product's picture in the reference's square frame, thumbnails under it when there are more, and a larger view. */

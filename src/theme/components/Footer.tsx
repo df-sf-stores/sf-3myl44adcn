@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentSettingsButton, Link, PoweredBy, StoreLogo, ThemeImage, useMenu, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ConsentSettingsButton, Link, PoweredBy, StoreLogo, ThemeImage, useMenu, useStorefront } from '@shopevy/storefront-core/theme'
 import { BadgeCheck, Basket, Clock, MapPin, Phone, Truck, WhatsAppMark } from './Icons'
 import { phoneDigits, whatsappLink } from './contact'
 import { pulsesFirst } from './catalog'

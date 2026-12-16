@@ -20,7 +20,7 @@ import {
   type AddressField,
   type CheckoutStepId,
   type FieldProblem,
-} from '@dripfunnel/storefront-core/theme'
+} from '@shopevy/storefront-core/theme'
 import { Retry } from './Retry'
 import { ChevronDown, ChevronUp } from '../Icons'
 import styles from '../../styles/checkout.module.css'

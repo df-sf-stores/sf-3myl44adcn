@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Link, navigate, useCart, useStorefront, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { Link, navigate, useCart, useStorefront, type ProductCard } from '@shopevy/storefront-core/theme'
 import { ArrowRight, Cart, Zap } from '../Icons'
 
 type Versions = { product: { versions: { id: string; inStock: boolean; available: boolean }[] } | null }

@@ -1,4 +1,4 @@
-import { Link, useListing, useSearch, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useListing, useSearch, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { SearchResults } from '../components/ListingResults'
 import { useCategoryNames } from '../components/catalog'

@@ -1,4 +1,4 @@
-import { Link, useStorefront, useWishlist } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront, useWishlist } from '@shopevy/storefront-core/theme'
 import { Layout } from '../../components/Layout'
 import { CardSkeleton, GridCard } from '../../components/ProductCard'
 import { useCategoryNames } from '../../components/catalog'

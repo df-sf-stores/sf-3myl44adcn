@@ -1,4 +1,4 @@
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 
 /** The reference's Not Found words, in its page column, with the way home and to the catalog. */

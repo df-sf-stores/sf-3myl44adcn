@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef } from 'react'
-import { Link, useInView, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useInView, useStorefront } from '@shopevy/storefront-core/theme'
 import { whatsappLink } from '../contact'
 import { ChevronUp } from '../Icons'
 

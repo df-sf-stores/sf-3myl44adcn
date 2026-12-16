@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { LegalNotices, Link, Price, RichText, SizeChart, useProduct, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { LegalNotices, Link, Price, RichText, SizeChart, useProduct, useStorefront } from '@shopevy/storefront-core/theme'
 import { BuyButtons } from '../components/interactive/BuyButtons'
 import { Carousel } from '../components/interactive/Carousel'
 import { Faq, Gallery } from '../components/interactive/Gallery'

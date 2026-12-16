@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 import { ContactForm } from '../components/interactive/ContactForm'
 import { Clock, Mail, MapPin, Phone } from '../components/Icons'

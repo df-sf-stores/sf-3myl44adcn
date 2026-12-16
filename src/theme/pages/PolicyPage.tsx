@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { useLocation, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useLocation, useStorefront } from '@shopevy/storefront-core/theme'
 import { Layout } from '../components/Layout'
 
 const Part = ({ title, children }: { title: string; children: ReactNode }) => (

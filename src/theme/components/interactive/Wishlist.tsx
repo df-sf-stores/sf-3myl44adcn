@@ -1,7 +1,7 @@
 'use client'
 
 import { createContext, useContext, type ReactNode } from 'react'
-import { Link, useStorefront, useWishlist, type WishlistPage } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront, useWishlist, type WishlistPage } from '@shopevy/storefront-core/theme'
 import { Heart } from '../Icons'
 
 /** One wishlist for the whole page, so a grid of hearts asks the shop once rather than once per card. */

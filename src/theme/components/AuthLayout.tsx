@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link, StoreLogo, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, StoreLogo, useStorefront } from '@shopevy/storefront-core/theme'
 import { Logo } from './interactive/Header'
 
 /** Sign in and register: the dark brand panel at the left from 1024px, the form centred beside it. */

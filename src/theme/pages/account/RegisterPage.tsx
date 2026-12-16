@@ -1,4 +1,4 @@
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 import { AuthLayout } from '../../components/AuthLayout'
 import { Layout } from '../../components/Layout'
 import { RegisterForm } from '../../components/interactive/AuthForms'

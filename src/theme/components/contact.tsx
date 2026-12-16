@@ -1,4 +1,4 @@
-import type { Storefront } from '@dripfunnel/storefront-core/theme'
+import type { Storefront } from '@shopevy/storefront-core/theme'
 
 type Store = Storefront['store']
 

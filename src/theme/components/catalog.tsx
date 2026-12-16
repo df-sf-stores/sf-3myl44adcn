@@ -1,4 +1,4 @@
-import { useCollections, useListing, type CollectionCard, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { useCollections, useListing, type CollectionCard, type ProductCard } from '@shopevy/storefront-core/theme'
 
 const slugOf = (href: string) => href.split('/').filter(Boolean).pop() ?? ''
 

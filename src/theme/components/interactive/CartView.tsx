@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { CodeField, EditAnswers, Image, LineAnswers, Link, OrderSummary, Price, useCart, useStorefront, type CartLine } from '@dripfunnel/storefront-core/theme'
+import { CodeField, EditAnswers, Image, LineAnswers, Link, OrderSummary, Price, useCart, useStorefront, type CartLine } from '@shopevy/storefront-core/theme'
 import { Retry } from './Retry'
 import { Close, Minus, Plus } from '../Icons'
 import card from '../../styles/card.module.css'
@@ -80,7 +80,7 @@ export const CartView = () => {
       <div className="grid gap-8 lg:grid-cols-3">
         <ul className="my-0 list-none space-y-4 pl-0 lg:col-span-2">
           {cart.lines.map((line) => (
-            <li key={line.versionId} className={`flex gap-4 rounded-xl border border-[#e2e8f0] bg-white p-4 shadow-xs transition-opacity ${line.pending ? 'opacity-60' : ''}`}>
+            <li key={line.lineId ?? line.versionId} className={`flex gap-4 rounded-xl border border-[#e2e8f0] bg-white p-4 shadow-xs transition-opacity ${line.pending ? 'opacity-60' : ''}`}>
               <div className="relative size-24 shrink-0 overflow-hidden rounded-lg bg-brand-tint sm:size-[108px]">
                 {line.photo ? <Image image={line.photo} alt={line.name} ratio={1} sizes="108px" className="absolute inset-0 size-full object-cover" /> : null}
               </div>
@@ -100,17 +100,17 @@ export const CartView = () => {
                   {problemWords(line) ? <p className="mt-1 mb-0 text-sm font-semibold text-danger">{problemWords(line)}</p> : null}
                   <div className="mt-3 flex items-center gap-4">
                     <div className="inline-flex h-10 items-center rounded-full border border-[#e2e8f0]" role="group" aria-label={t('shop.cart.quantity', { name: line.name })}>
-                      <button type="button" aria-label={t('shop.cart.less')} disabled={line.quantity <= 1} onClick={() => void page.setQuantity(line.versionId, line.quantity - 1)} className="flex size-9 items-center justify-center rounded-full border-0 bg-transparent p-0 text-ink hover:bg-muted disabled:opacity-40">
+                      <button type="button" aria-label={t('shop.cart.less')} disabled={line.quantity <= 1} onClick={() => void page.setQuantity(line.versionId, line.quantity - 1, line.lineId)} className="flex size-9 items-center justify-center rounded-full border-0 bg-transparent p-0 text-ink hover:bg-muted disabled:opacity-40">
                         <Minus className="size-4" />
                       </button>
                       <span className="w-9 text-center font-medium tabular-nums" aria-live="polite">
                         {line.quantity}
                       </span>
-                      <button type="button" aria-label={t('shop.cart.more')} onClick={() => void page.setQuantity(line.versionId, line.quantity + 1)} className="flex size-9 items-center justify-center rounded-full border-0 bg-transparent p-0 text-ink hover:bg-muted">
+                      <button type="button" aria-label={t('shop.cart.more')} onClick={() => void page.setQuantity(line.versionId, line.quantity + 1, line.lineId)} className="flex size-9 items-center justify-center rounded-full border-0 bg-transparent p-0 text-ink hover:bg-muted">
                         <Plus className="size-4" />
                       </button>
                     </div>
-                    <button type="button" onClick={() => void page.remove(line.versionId)} className="inline-flex size-8 items-center justify-center rounded-md border-0 bg-transparent p-0 text-danger hover:bg-danger/10">
+                    <button type="button" onClick={() => void page.remove(line.versionId, line.lineId)} className="inline-flex size-8 items-center justify-center rounded-md border-0 bg-transparent p-0 text-danger hover:bg-danger/10">
                       <Close className="size-4" />
                       <span className="sr-only">{t('site.cart.remove')}</span>
                     </button>

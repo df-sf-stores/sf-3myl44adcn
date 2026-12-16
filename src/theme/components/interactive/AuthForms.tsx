@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Form, Link, SubmitButton, TextField, navigate, useSignIn, useStorefront, type FieldProblem } from '@dripfunnel/storefront-core/theme'
+import { Form, Link, SubmitButton, TextField, navigate, useSignIn, useStorefront, type FieldProblem } from '@shopevy/storefront-core/theme'
 import styles from '../../styles/auth.module.css'
 
 const useRefusal = (code: string | null) => {

@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, type ReactNode } from 'react'
-import { useMediaQuery, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useMediaQuery, useStorefront } from '@shopevy/storefront-core/theme'
 import { ChevronLeft, ChevronRight } from '../Icons'
 import car from '../../styles/carousel.module.css'
 

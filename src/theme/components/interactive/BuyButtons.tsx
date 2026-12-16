@@ -1,7 +1,7 @@
 'use client'
 
 import { useRef, useState } from 'react'
-import { AddToCart, BuyNow, Link, Price, useInView, useStorefront, type ProductPage } from '@dripfunnel/storefront-core/theme'
+import { AddToCart, BuyNow, Link, Price, useInView, useStorefront, type ProductPage } from '@shopevy/storefront-core/theme'
 import { Cart, Minus, Plus, Zap } from '../Icons'
 import card from '../../styles/card.module.css'
 

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, PreviewBanner, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, PreviewBanner, useStorefront } from '@shopevy/storefront-core/theme'
 import { Header } from './interactive/Header'
 import { WishlistProvider } from './interactive/Wishlist'
 import { Footer, WhatsAppButton } from './Footer'

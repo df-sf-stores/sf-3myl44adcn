@@ -1,4 +1,4 @@
-import { Link, useStorefront, type Listing, type ProductCard } from '@dripfunnel/storefront-core/theme'
+import { Link, useStorefront, type Listing, type ProductCard } from '@shopevy/storefront-core/theme'
 import { FilterPanel, Pagination, SortSelect } from './interactive/Filters'
 import { Retry } from './interactive/Retry'
 import { CardSkeleton, ListingCard, SearchCard } from './ProductCard'

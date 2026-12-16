@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react'
-import { Image, Link, Price, SearchField, StoreLogo, navigate, useAccount, useCart, useListing, useMenu, useStorefront, type MenuItem } from '@dripfunnel/storefront-core/theme'
+import { Image, Link, Price, SearchField, StoreLogo, navigate, useAccount, useCart, useListing, useMenu, useStorefront, type MenuItem } from '@shopevy/storefront-core/theme'
 import { ArrowRight, Bag, Cart, ChevronDown, ChevronUp, Close, Heart, MenuIcon, SearchIcon, UserIcon } from '../Icons'
 import { pulsesFirst } from '../catalog'
 import { WishlistLink } from './Wishlist'
